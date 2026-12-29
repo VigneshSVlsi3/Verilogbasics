@@ -21,3 +21,14 @@ $monitor	Automatically prints when signals change
 $finish	Ends simulation
 File I/O	Reads/writes simulation files
 Real-number variables	Simulation-oriented real values
+
+
+Non-Synthesizable Constructs
+"initial" construct
+· Delays in assignments and test benches.
+"time" construct
+“real” data type
+. The operators " === " and " !== "
+· "fork ... join" constructs
+"force ... release" constructs
+. Variables in loop control
