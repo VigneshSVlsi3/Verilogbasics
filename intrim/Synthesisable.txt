@@ -1,0 +1,23 @@
+A. Synthesizable constructs
+These can generally be converted into hardware when used appropriately.
+Verilog construct	Hardware interpretation
+assign	Combinational logic
+always @(*)	Combinational logic
+always @(posedge clk)	Flip-flops / sequential logic
+if-else	Selection logic, often MUX
+case	Selection logic, often MUX
+and, or, not	Logic gates
+Module instantiation	Connects hardware modules
+Bit-select [3]	Selects one bit
+Part-select [7:4]	Selects a group of bits
+
+B. Non-synthesizable constructs
+These are generally used for simulation and testing, not hardware implementation.
+Construct	Purpose
+initial	Runs simulation initialization
+#5	Simulation delay
+$display	Prints information
+$monitor	Automatically prints when signals change
+$finish	Ends simulation
+File I/O	Reads/writes simulation files
+Real-number variables	Simulation-oriented real values
